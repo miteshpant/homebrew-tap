@@ -2,28 +2,28 @@
 class Rewrap < Formula
   desc "Find quantum-vulnerable cryptography and migrate it to post-quantum"
   homepage "https://github.com/miteshpant/rewrap"
-  version "0.2.0"
+  version "0.3.0"
   license all_of: ["Apache-2.0", "AGPL-3.0-only"]
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.2.0/rewrap_0.2.0_darwin_arm64.tar.gz"
-      sha256 "9894386819c68499b44c6931abde240ce7022a0cbc78ab8f333693f19089f5ca"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.3.0/rewrap_0.3.0_darwin_arm64.tar.gz"
+      sha256 "61dad2c41937e6707fc75568222aa79386487196d3500247938e621438d8cfea"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.2.0/rewrap_0.2.0_darwin_amd64.tar.gz"
-      sha256 "4e2986e41677c72db2a76a4c07191cd0ba215e15aca65034993b9a0e8417b814"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.3.0/rewrap_0.3.0_darwin_amd64.tar.gz"
+      sha256 "1aaa8d84593a1302d5b4c7f09e2d470c99d2f3523321c2a9dfb526eaa3bab22f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.2.0/rewrap_0.2.0_linux_arm64.tar.gz"
-      sha256 "3e6c3385219c3e10ad5e4a22bacd36d745f49a31090efbdd158a8cf37b74a645"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.3.0/rewrap_0.3.0_linux_arm64.tar.gz"
+      sha256 "81f6d979bfbcf25dd85d911aee7d87048eee6fbf6e812c6496da8dea73fd0c84"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.2.0/rewrap_0.2.0_linux_amd64.tar.gz"
-      sha256 "6ee06a71226128990d0a5da5482a380d322a84870bbc4f85b4e0e3d669cae194"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.3.0/rewrap_0.3.0_linux_amd64.tar.gz"
+      sha256 "235678c1080b0c2e2a584fd7a2d16baccdb4c3b6c097adcb88142456a95bd50c"
     end
   end
 
@@ -35,4 +35,3 @@ class Rewrap < Formula
     assert_match "rewrap v#{version}", shell_output("#{bin}/rewrap version")
   end
 end
-
