@@ -2,33 +2,55 @@
 class Rewrap < Formula
   desc "Find quantum-vulnerable cryptography and migrate it to post-quantum"
   homepage "https://github.com/miteshpant/rewrap"
-  version "0.4.0"
+  version "0.5.0"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.4.0/rewrap_0.4.0_darwin_arm64.tar.gz"
-      sha256 "3f68032d85006459f2e3cda45eef0276f2f769662c7074cc851d20b1c50f4c15"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.5.0/rewrap_0.5.0_darwin_arm64.tar.gz"
+      sha256 "38d296083ec1909611e1485f738edd07b3a1cc18ecd19213ddc52b1c2152d229"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.4.0/rewrap_0.4.0_darwin_amd64.tar.gz"
-      sha256 "c06c877ee68507dfaa88f05876af9d163aae6bcd89accf2c2bf5125e80ab0c0d"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.5.0/rewrap_0.5.0_darwin_amd64.tar.gz"
+      sha256 "14c7d73787378348c22196e2d5c8c113806b03aa0440dc974bb7a9a7069cb989"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.4.0/rewrap_0.4.0_linux_arm64.tar.gz"
-      sha256 "cbbe6e6d310bbb34b022b8cbb74f0ae748a910aee0967ced1a07ff1fb067a71e"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.5.0/rewrap_0.5.0_linux_arm64.tar.gz"
+      sha256 "edddcba96db5249f0be405ab963b70d5d6bbc9fee9fa1ebc52ea02493655c4bf"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.4.0/rewrap_0.4.0_linux_amd64.tar.gz"
-      sha256 "9416b42d1ba58aa78b6c6abd1081f2ae037b68a5bcf773b900ca83228287337d"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.5.0/rewrap_0.5.0_linux_amd64.tar.gz"
+      sha256 "b620c5dfc9bc24fcf31a6b5333abde64696c068c3df04422e31cc8a73dbba782"
     end
   end
 
   def install
     bin.install "rewrap", "rewrap-server", "rewrap-agent"
+  end
+
+  def post_install
+    (etc/"rewrap").mkpath
+  end
+
+  # brew services start rewrap: runs the agent once it is enrolled.
+  service do
+    run [opt_bin/"rewrap-agent", "--config", etc/"rewrap/agent.json"]
+    keep_alive true
+    working_dir var
+    log_path var/"log/rewrap-agent.log"
+    error_log_path var/"log/rewrap-agent.log"
+  end
+
+  def caveats
+    <<~EOS
+      To run the agent in the background, register it on your Rewrap server
+      (Agents page), then:
+        rewrap-agent enroll --config #{etc}/rewrap/agent.json --server https://rewrap.example.com --source ~/Documents
+        brew services start rewrap
+    EOS
   end
 
   test do
