@@ -2,28 +2,28 @@
 class Rewrap < Formula
   desc "Find quantum-vulnerable cryptography and migrate it to post-quantum"
   homepage "https://github.com/miteshpant/rewrap"
-  version "0.7.6"
+  version "0.7.7"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.6/rewrap_0.7.6_darwin_arm64.tar.gz"
-      sha256 "f7ce3ee681af64ae0afc24112df22c59bd30c93bc69e4492908aa388e8ffe78c"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.7/rewrap_0.7.7_darwin_arm64.tar.gz"
+      sha256 "0a506eb79ea88d39e71f32c79cc63d4ec39ccac5952384c64819280a6286382b"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.6/rewrap_0.7.6_darwin_amd64.tar.gz"
-      sha256 "c1faeba2826c47c4df73113025cecee567ff863df389ff3f2b38082de8841ae0"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.7/rewrap_0.7.7_darwin_amd64.tar.gz"
+      sha256 "82ec0cdac65bc95405a1c5a174212f6a9c80ae45f53def913affcc346e0f36db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.6/rewrap_0.7.6_linux_arm64.tar.gz"
-      sha256 "1b8966a5295249b54384ad1c4b83c3faf43be16b5d3b6cdaf58e3e3becd7d6b6"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.7/rewrap_0.7.7_linux_arm64.tar.gz"
+      sha256 "9f3dcfc1fdceb82a7cb0c574a303e88b1f91eb5126bcc6bb1f21442497396a79"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.6/rewrap_0.7.6_linux_amd64.tar.gz"
-      sha256 "ea9b52427fe956637e6390c671975ac3d76008447562815f809a9e10cbeaee82"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.7.7/rewrap_0.7.7_linux_amd64.tar.gz"
+      sha256 "af742cdb2f495596d9ef7e304130fd42b92b6aaac5205821a63b8f49a8c06cb3"
     end
   end
 
