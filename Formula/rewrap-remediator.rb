@@ -2,28 +2,28 @@
 class RewrapRemediator < Formula
   desc "Rewrap remediator: migrates data and keys to post-quantum cryptography"
   homepage "https://github.com/miteshpant/rewrap/blob/main/docs/binaries.md"
-  version "0.8.1"
+  version "0.8.2"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.1/rewrap-remediator_0.8.1_darwin_arm64.tar.gz"
-      sha256 "ab0b1830146ec12f17f99216c8c7e72cdfb914f5ba1bfb455f5fc8e7ac0d3d0e"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.2/rewrap-remediator_0.8.2_darwin_arm64.tar.gz"
+      sha256 "b04511629b911af7a8f7a5e220b6c9960fdf453b190f9486d8d6a2ac2bb40ed6"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.1/rewrap-remediator_0.8.1_darwin_amd64.tar.gz"
-      sha256 "56bbe2063589ac3146c91ea1d7f176ded8fbe43442163d9a5423b7a82b5d9e65"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.2/rewrap-remediator_0.8.2_darwin_amd64.tar.gz"
+      sha256 "290b0470f7257e5dbd03acd3fe50e41fc0fd7bf2cca200c284c881e86c9333df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.1/rewrap-remediator_0.8.1_linux_arm64.tar.gz"
-      sha256 "fb2b80e1cbf7671c7d3f98e461dd4fb54ae17c984f1f1d4c74c721d7e37d1392"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.2/rewrap-remediator_0.8.2_linux_arm64.tar.gz"
+      sha256 "cdff2d632bb84801b9a09b4dfba561f6e271260b5ce0de12a7f3e1a884dba206"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.1/rewrap-remediator_0.8.1_linux_amd64.tar.gz"
-      sha256 "b46a47212f51fdda3604eb5c8c212b28c52534e2814f6f266aa5f9f1b3b76707"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.2/rewrap-remediator_0.8.2_linux_amd64.tar.gz"
+      sha256 "b84980bf4f426fada90572be9e96d650c915c0cd4bd2c0f7d47ddeeb7b24a4d1"
     end
   end
 
