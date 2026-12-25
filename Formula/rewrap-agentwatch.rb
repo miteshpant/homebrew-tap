@@ -2,28 +2,28 @@
 class RewrapAgentwatch < Formula
   desc "Rewrap agentwatch: finds AI coding agents and the keys they can reach, read-only"
   homepage "https://github.com/miteshpant/rewrap/blob/main/docs/binaries.md"
-  version "0.8.7"
+  version "0.9.5"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-agentwatch_0.8.7_darwin_arm64.tar.gz"
-      sha256 "62ce1bd744244ef008bcb7cb32e4eec3300d4bb9194e3e54e903c4c10e6e3894"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-agentwatch_0.9.5_darwin_arm64.tar.gz"
+      sha256 "7927f4b6c3e0a5e00077cce36169607bf96afa53085d924c80288eae179001b3"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-agentwatch_0.8.7_darwin_amd64.tar.gz"
-      sha256 "3111e250e6dfef662a8ed872e593fafa6d43aa73d48b13ab358825c94bede6d1"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-agentwatch_0.9.5_darwin_amd64.tar.gz"
+      sha256 "d373c58e869344edb6f9dca93b8f86638f4bec03ccdbed581a325639ca035fa4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-agentwatch_0.8.7_linux_arm64.tar.gz"
-      sha256 "3faea0fbbef654c710c25ce7677984fb0ac8725cc4d88cd96fe3fe1b9916b59f"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-agentwatch_0.9.5_linux_arm64.tar.gz"
+      sha256 "3324434657b70e9f883b1ebcafa6ebd79dacc053f2b4eb51e97699748c081d0c"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-agentwatch_0.8.7_linux_amd64.tar.gz"
-      sha256 "cecce23e7c07d06402f56f478b9511c920696c0d6e2bf018966fcf7b4c823b4d"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-agentwatch_0.9.5_linux_amd64.tar.gz"
+      sha256 "367dc62570cd933709f4649b533d596409f3ab559fc3afa5f88ec3ab929490ec"
     end
   end
 

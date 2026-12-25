@@ -2,28 +2,28 @@
 class RewrapFinder < Formula
   desc "Rewrap finder: lists what to scan for quantum-vulnerable cryptography"
   homepage "https://github.com/miteshpant/rewrap/blob/main/docs/binaries.md"
-  version "0.8.7"
+  version "0.9.5"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-finder_0.8.7_darwin_arm64.tar.gz"
-      sha256 "04140d0c0c9c17f984d379c50ccb7526503e60a44fca01bd8b37ac9e48a3fe96"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-finder_0.9.5_darwin_arm64.tar.gz"
+      sha256 "d52e86a5332b96aa4b5cf59c10421ba009eea7ac458b6d58b77355a5a7bae67c"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-finder_0.8.7_darwin_amd64.tar.gz"
-      sha256 "e81260233cbedcfc6ff9f03b4300f7b88b3ffdf841ae784f96a4aa17b015f222"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-finder_0.9.5_darwin_amd64.tar.gz"
+      sha256 "5878d48ac6637f28b20d3b55a5555986c6049ad46fe3b4eb673480041aea758f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-finder_0.8.7_linux_arm64.tar.gz"
-      sha256 "50828006bf603626e1187e9ac5571f10493dcb0abab1bab517f4458296769eaa"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-finder_0.9.5_linux_arm64.tar.gz"
+      sha256 "6556d6cdc643cd8756326b5f1eb78674bdc255b1829b481588d9b1b23093f122"
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.8.7/rewrap-finder_0.8.7_linux_amd64.tar.gz"
-      sha256 "bbd2eb896d3a827c2eac6c7e34f8ea69f2cbdde27200f54886daedff33a45d7f"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.5/rewrap-finder_0.9.5_linux_amd64.tar.gz"
+      sha256 "a68c26fe795a63a1e6d5dbe0e00b8c5ad7f65ddb400daa6a406aff5fc2705755"
     end
   end
 
