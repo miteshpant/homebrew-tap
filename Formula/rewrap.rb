@@ -2,109 +2,109 @@
 class Rewrap < Formula
   desc "Find quantum-vulnerable cryptography and migrate it to post-quantum"
   homepage "https://github.com/miteshpant/rewrap"
-  version "0.9.6"
+  version "0.9.7"
   license "FSL-1.1-ALv2"
 
   # With the all-in-one rewrap come the finder, the read-only scanner, the
   # remediator and agentwatch as separate programs (docs/binaries.md).
   on_macos do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap_0.9.6_darwin_arm64.tar.gz"
-      sha256 "f7147e01a46fa569d6681be846ea0c5bb2d4cec1efcea0757d777bf3152bf4ab"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap_0.9.7_darwin_arm64.tar.gz"
+      sha256 "3eb6a4c1952616abfc0f6331c12010692fbdb31b9fcd9aef664a01b304b168aa"
 
       resource "rewrap-finder" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-finder_0.9.6_darwin_arm64.tar.gz"
-        sha256 "3567ec8b4dc7aebcf619e23c82bd8c84d08011ddb6f3f380edf522048e475be6"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-finder_0.9.7_darwin_arm64.tar.gz"
+        sha256 "970850f0f597a444877d36ad5c477a500f2e6ec8e4d4eb6058f3c9d9ae5286be"
       end
 
       resource "rewrap-scanner" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-scanner_0.9.6_darwin_arm64.tar.gz"
-        sha256 "9573677b1f4ad98f2edca41574840852183e5317fb732b864a17dee558d84d53"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-scanner_0.9.7_darwin_arm64.tar.gz"
+        sha256 "a2228cce7e27461fa3c874a19156731ad3303f5db6706f2beca8002d46f6c526"
       end
 
       resource "rewrap-remediator" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-remediator_0.9.6_darwin_arm64.tar.gz"
-        sha256 "5d4e5ac74b08dff906852d03ce264f8978b504226dcb97d7c2716746503d95ae"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-remediator_0.9.7_darwin_arm64.tar.gz"
+        sha256 "9800a1e4e95c4020ad2e16cf54b00cfc668e8c46480b39c0c8a51c3dae567907"
       end
 
       resource "rewrap-agentwatch" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-agentwatch_0.9.6_darwin_arm64.tar.gz"
-        sha256 "157c6138ebec73a95621dccf721aa72fda918756b698d4ebae679fd99752876b"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-agentwatch_0.9.7_darwin_arm64.tar.gz"
+        sha256 "c55388510e56e4103f15d5ee59c053b7116e69c8910b0baced356bd2198dba19"
       end
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap_0.9.6_darwin_amd64.tar.gz"
-      sha256 "7f2ca316d374f876015ea5a2c2d95e2c5b9cecfc3699c5bb22cbddcd1900852c"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap_0.9.7_darwin_amd64.tar.gz"
+      sha256 "ef9900148714e38d60a218ed00ce23c4c8335cfd50117eeebffb2e98ffaa144b"
 
       resource "rewrap-finder" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-finder_0.9.6_darwin_amd64.tar.gz"
-        sha256 "4ff801161e5658a974138e591147f69fe4acb2d10887619c795982e7d516d34e"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-finder_0.9.7_darwin_amd64.tar.gz"
+        sha256 "3c4230bd0020dc96ead1cf414375f92bb127ae60b107d769400030dc8a036a44"
       end
 
       resource "rewrap-scanner" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-scanner_0.9.6_darwin_amd64.tar.gz"
-        sha256 "fb17945d098737d40aecf1377ac0199e593e7e725ffdc768adb51d771c60950c"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-scanner_0.9.7_darwin_amd64.tar.gz"
+        sha256 "8fb2ccd4a82907cb258ef6164426ee8cd5097a7c117644767eb22f0ffc788516"
       end
 
       resource "rewrap-remediator" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-remediator_0.9.6_darwin_amd64.tar.gz"
-        sha256 "8351407e7ddbca47bbec16a1c926cb272f321db94195debc0d29e11fbe141279"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-remediator_0.9.7_darwin_amd64.tar.gz"
+        sha256 "6f25d6736fc9694862305cc9a00e118d75a6b7e7526e3cce0aa7ccbf051a0fd6"
       end
 
       resource "rewrap-agentwatch" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-agentwatch_0.9.6_darwin_amd64.tar.gz"
-        sha256 "f9ab9a31e4d70407ca016e4400e98957bff821c9008d9b54c3aef4cd06f37533"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-agentwatch_0.9.7_darwin_amd64.tar.gz"
+        sha256 "554a369f34f31e819fa8c6484f9f22c9f6c67fded4706199a5577efa85d3a638"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap_0.9.6_linux_arm64.tar.gz"
-      sha256 "222010fe9a13c816852e7625eb42bf2bf9fea98609e1421e723de45df97f2a2d"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap_0.9.7_linux_arm64.tar.gz"
+      sha256 "1f30047d5f458c6074454fc4626d28f4550285e9dfd69d9a186e9f04c3637ffc"
 
       resource "rewrap-finder" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-finder_0.9.6_linux_arm64.tar.gz"
-        sha256 "aaa68c7bbad3040e6d49fa10a37a8cacb9c8837cb3c8b3944adb67d9aa950d23"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-finder_0.9.7_linux_arm64.tar.gz"
+        sha256 "3d58e5bd6673465561baed1ad92bf7a6b8c27d86ea4b275dd2afa57909a27302"
       end
 
       resource "rewrap-scanner" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-scanner_0.9.6_linux_arm64.tar.gz"
-        sha256 "b465211f296c07b6919f44a227f801fe3ca470909c7fd20347b0627f59630b13"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-scanner_0.9.7_linux_arm64.tar.gz"
+        sha256 "130190b0061778ab666f4f0b0c87a2f69a10f62b60805e7ee26090167c3843bb"
       end
 
       resource "rewrap-remediator" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-remediator_0.9.6_linux_arm64.tar.gz"
-        sha256 "a22fd9c6ad56e3d3ed8c22ea4ecd7c498dd72a286cc66d759bc393bcd95586aa"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-remediator_0.9.7_linux_arm64.tar.gz"
+        sha256 "098bcddb67b2525ab7f13bc7641a7d7df44ff1af5f812cfc20ef778fbab296cf"
       end
 
       resource "rewrap-agentwatch" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-agentwatch_0.9.6_linux_arm64.tar.gz"
-        sha256 "add4834a37ab42093b55cb9b5cf830612e7148accb7b4de5e4b8d5fb84169f2b"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-agentwatch_0.9.7_linux_arm64.tar.gz"
+        sha256 "21b85826c4b46a9ffa6512531dc757c1b87727d15b1841bdd85934bad893169f"
       end
     end
     on_intel do
-      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap_0.9.6_linux_amd64.tar.gz"
-      sha256 "f150964821ec62d1aca518ecb2a17f75409f6be0b63013f55337157e8652b3e3"
+      url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap_0.9.7_linux_amd64.tar.gz"
+      sha256 "e470d57ef357ca9535b5e9d629dc430bc5c42cebce079bdb177c3ce8d5c76bbc"
 
       resource "rewrap-finder" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-finder_0.9.6_linux_amd64.tar.gz"
-        sha256 "de8321c4512e99f5b2358c30fe2339e4271faf56824a265e724fdda986b32a99"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-finder_0.9.7_linux_amd64.tar.gz"
+        sha256 "d14ff446c1f67335ae056d581b733e3e8086506aa50c219ab5ca15b851600808"
       end
 
       resource "rewrap-scanner" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-scanner_0.9.6_linux_amd64.tar.gz"
-        sha256 "0472f0cefba38d43b28391b709d1c0a33499d039386e2056abe2c93a65be0599"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-scanner_0.9.7_linux_amd64.tar.gz"
+        sha256 "86c5c20424622dab7fa12e6ea581ad1062137211877748aae30a618a7b89d82e"
       end
 
       resource "rewrap-remediator" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-remediator_0.9.6_linux_amd64.tar.gz"
-        sha256 "31715b6dbb7d1893979f43f6159cdd606550291becec87a539b0d230531ba66b"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-remediator_0.9.7_linux_amd64.tar.gz"
+        sha256 "c602e8bb71018932cfe0764fd502a97e0e42021c36a3eb848b7bb5335db4dd01"
       end
 
       resource "rewrap-agentwatch" do
-        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.6/rewrap-agentwatch_0.9.6_linux_amd64.tar.gz"
-        sha256 "510a3f74178939c199a32df27e10850dfa4231f8209fcf0b466d62a9211ba944"
+        url "https://github.com/miteshpant/rewrap/releases/download/v0.9.7/rewrap-agentwatch_0.9.7_linux_amd64.tar.gz"
+        sha256 "5e32d0588180c8f6d44667784cfd32f6b22bb929fe4acacabf8d669adc01c301"
       end
     end
   end
