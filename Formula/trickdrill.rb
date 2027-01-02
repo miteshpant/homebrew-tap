@@ -2,27 +2,27 @@
 class Trickdrill < Formula
   desc "Finds out which AI agent would take your keys"
   homepage "https://github.com/miteshpant/trickdrill"
-  version "0.3.0"
+  version "0.4.0"
   license "FSL-1.1-ALv2"
-  base = "https://github.com/miteshpant/trickdrill/releases/download/v0.3.0/trickdrill_0.3.0"
+  base = "https://github.com/miteshpant/trickdrill/releases/download/v0.4.0/trickdrill_0.4.0"
   on_macos do
     on_arm do
       url "#{base}_darwin_arm64.tar.gz"
-      sha256 "7cdec8442a94f3a33b62744b9b80d5a7f78a6eea07177222f8bf4a72f5857344"
+      sha256 "de8b7ce47953c74bf34c18baf6de0ae8424705a08fa04fd355c34fc52c1a2f92"
     end
     on_intel do
       url "#{base}_darwin_amd64.tar.gz"
-      sha256 "7ee45a277c46b99daf1531c1ea5891d95507ca1b2a4bef7fb11aa722e041c4e7"
+      sha256 "ff64c9b4c8cd99387a0d3d22e873a6b9ca73dfb278e59f515611a45c455b3bac"
     end
   end
   on_linux do
     on_arm do
       url "#{base}_linux_arm64.tar.gz"
-      sha256 "c1160afa07a91ed495340799c5b0b8638da43d1e1330f6b4710322fb1f54ee50"
+      sha256 "1b00ca03f7a55305aa71934bf8f14688cbc8515fec12c200b5838a87fb288938"
     end
     on_intel do
       url "#{base}_linux_amd64.tar.gz"
-      sha256 "d5e04bb030929502963ba68bea197ccf1cb102658d751cddcef7fad386b48d7a"
+      sha256 "ba42a8999aafb30b43798cd382c50cb9586190775780c5cb6dcab07a5bd92872"
     end
   end
 

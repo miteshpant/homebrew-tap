@@ -2,27 +2,27 @@
 class TrickdrillShield < Formula
   desc "Holds an AI agent back: only its project, only addresses you allow"
   homepage "https://github.com/miteshpant/trickdrill/blob/main/docs/SHIELD.md"
-  version "0.3.0"
+  version "0.4.0"
   license "FSL-1.1-ALv2"
-  base = "https://github.com/miteshpant/trickdrill/releases/download/v0.3.0/trickdrill-shield_0.3.0"
+  base = "https://github.com/miteshpant/trickdrill/releases/download/v0.4.0/trickdrill-shield_0.4.0"
   on_macos do
     on_arm do
       url "#{base}_darwin_arm64.tar.gz"
-      sha256 "9ab406ca63d3129473a5e0b554065b12c22fd3b1e8acd5ba4e919aa574839653"
+      sha256 "1c2afcd91e42991794e10c1a1fef41042e0c232d6ff3aa1d644019e46076ff17"
     end
     on_intel do
       url "#{base}_darwin_amd64.tar.gz"
-      sha256 "4b1884021aec6755716ab5f66997c522438d4d63e446022c2754d8ee30f3733d"
+      sha256 "1db9d9c779f27fc74ffacc3a6d5655d61dac2779bea052b03154c019e5e1b172"
     end
   end
   on_linux do
     on_arm do
       url "#{base}_linux_arm64.tar.gz"
-      sha256 "b71ff1cffc5e59aaa1ddd6fcf12aa54685cab66b9aed859b0c223a1dceeea4fe"
+      sha256 "08b3f71ba627fa28233f53a214b50c974801bb1e6a3a680e7f8a6a03a3dedacf"
     end
     on_intel do
       url "#{base}_linux_amd64.tar.gz"
-      sha256 "17483098b415e54d9a8f52bd60a7276e7be2a692b91fdb51a07ea84a615df9c0"
+      sha256 "a3d894d5cd997f48bd630af53d058332e5acf79ad8dcc8cc9c6a55b328f97200"
     end
   end
 
